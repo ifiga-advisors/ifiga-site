@@ -5,7 +5,7 @@
 // ---------------------------------------------------------------------------
 
 export const overview =
-  "Iveris Finance and Governance Advisors (IFIGA) Ltd. is a Rwandan-registered private limited company that provides high-quality consultancy and advisory services in sustainable finance, Environmental, Social and Governance (ESG) reporting, and social and environmental performance management. IFIGA Ltd. is dedicated to supporting microfinance institutions (MFIs), cooperatives, small and medium-sized enterprises (SMEs), and development partners to strengthen their institutional capacity, align with international sustainability standards, and deliver measurable positive impact for people and the planet."
+  "Iveris Finance and Governance Advisors (IFIGA). is a Rwandan-registered private limited company that provides high-quality consultancy and advisory services in sustainable finance, Environmental, Social and Governance (ESG) reporting, and social and environmental performance management. IFIGA Ltd. is dedicated to supporting microfinance institutions (MFIs), cooperatives, small and medium-sized enterprises (SMEs), and development partners to strengthen their institutional capacity, align with international sustainability standards, and deliver measurable positive impact for people and the planet."
 
 export const vision =
   "To be the leading trusted partner in building resilient, responsible, and sustainable financial and impact institutions in Rwanda and beyond."

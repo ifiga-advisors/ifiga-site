@@ -32,8 +32,7 @@ export default function Navbar() {
     <header className={`navbar${scrolled ? " navbar--scrolled" : ""}`}>
       <Container className="navbar__inner">
         <Link to="/" className="navbar__brand" aria-label={`${company.name} — home`}>
-          <img src= {assest("/logo-mark.png")} alt="" className="navbar__logo-mark" />
-          <img src= {assest("/logo-wordmark.png")} alt={`${company.name} logo`} className="navbar__logo-wordmark" />
+          <img src={assest("/ifiga_logo_v2.png")} alt={`${company.name} logo`} className="navbar__logo" />
         </Link>
 
         {/* Desktop navigation */}
@@ -50,7 +49,7 @@ export default function Navbar() {
           ))}
           <ThemeToggle />
           {ctaRoute && (
-            <Button to={ctaRoute.path} variant="outline" size="sm" pill>
+            <Button to={ctaRoute.path} variant="accent" size="sm" pill>
               {ctaRoute.label}
             </Button>
           )}

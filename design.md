@@ -1,6 +1,6 @@
 # IFIGA Ltd. — Engineering Guide
 
-Marketing site for Iveris Finance and Governance Advisors (IFIGA) Ltd. Seven routes:
+Marketing site for Iveris Finance and Governance Advisors (IFIGA). Seven routes:
 Home, About, Our Team, Services, Blog, FAQ, Contact. Responsive, light/dark, static SPA.
 
 ## Stack

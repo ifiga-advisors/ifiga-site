@@ -1,5 +1,6 @@
-import { Leaf, Users, TrendingUp, ShieldCheck } from "lucide-react"
+import { Leaf, Users, TrendingUp, ShieldCheck, Landmark, Briefcase, Handshake, ArrowRight } from "lucide-react"
 import type { LucideIcon } from "lucide-react"
+import { Link } from "react-router-dom"
 import Container from "../components/ui/Container"
 import Button from "../components/ui/Button"
 import SectionHeading from "../components/ui/SectionHeading"
@@ -16,31 +17,60 @@ const pillars: Pillar[] = [
   { icon: ShieldCheck, title: "Trust & Integrity", text: "The highest standards of ethics and accountability." },
 ]
 
+/** Audience groups shown in the strip below the hero. */
+const audiences: { icon: LucideIcon; label: string }[] = [
+  { icon: Landmark, label: "Microfinance Institutions" },
+  { icon: Users, label: "Cooperatives" },
+  { icon: Briefcase, label: "SMEs" },
+  { icon: Handshake, label: "Development Partners" },
+]
+
 export default function Home() {
   return (
     <>
       {/* Hero */}
       <section className="hero">
         <Container className="hero__inner">
-          <div>
+          <div className="hero__content">
             <span className="hero__eyebrow">{company.fullName}</span>
-            <h1 className="hero__title">{company.tagline}</h1>
+            <h1 className="hero__title">
+              Driving <span className="hero__title-accent">Sustainable Finance.</span>
+              <span className="hero__title-line2">Creating Lasting Impact.</span>
+            </h1>
             <p className="hero__text">
               A Rwandan advisory firm helping MFIs, cooperatives, SMEs, and
               development partners strengthen governance, embed sustainability,
               and achieve lasting impact.
             </p>
             <div className="hero__actions">
-              <Button to="/services" variant="accent">Our Services</Button>
-              <Button to="/contact" variant="outline-light">Contact Us</Button>
+              <Button to="/services" variant="accent" pill>
+                Our Services <ArrowRight size={18} />
+              </Button>
+              <Link to="/about" className="hero__link group">
+                Explore Our Approach
+                <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
+              </Link>
             </div>
           </div>
-          <div className="hero__logo-wrap">
-            <div className="hero__logo-card">
-              <img src= {assest("/logo.png")} alt={`${company.name} logo`} className="w-72" />
-            </div>
+
+          <div className="hero__media">
+            <img
+              src={assest("/people_in_office.png")}
+              alt="IFIGA advisors in a strategy session in Kigali"
+              className="hero__image"
+            />
           </div>
         </Container>
+
+        <div className="audience-strip">
+          <Container className="audience-strip__inner">
+            {audiences.map((a) => (
+              <Link key={a.label} to="/services" className="audience-pill">
+                <a.icon size={16} /> {a.label}
+              </Link>
+            ))}
+          </Container>
+        </div>
       </section>
 
       {/* Value pillars */}

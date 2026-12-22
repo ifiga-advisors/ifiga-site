@@ -10,7 +10,7 @@
 /** Legal identity and primary contact details. */
 export const company = {
   name: "IFIGA Ltd.",
-  fullName: "Iveris Finance and Governance Advisors (IFIGA) Ltd.",
+  fullName: "Iveris Finance and Governance Advisors (IFIGA)",
   tagline: "Driving Sustainable Finance. Creating Lasting Impact.",
   tin: "156282612",
   country: "Rwanda",

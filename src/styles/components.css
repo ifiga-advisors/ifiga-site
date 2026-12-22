@@ -91,26 +91,28 @@
     @apply shadow-soft;
   }
   .navbar__inner {
-    @apply flex h-24 items-center justify-between;
+    @apply flex h-28 items-center justify-between;
   }
   .navbar__brand {
     @apply flex items-center dark:rounded-lg dark:bg-white dark:px-2 dark:py-1;
   }
-  .navbar__logo-mark {
-    @apply h-16 w-auto;
-  }
-  .navbar__logo-wordmark {
-    @apply -ml-3 h-14 w-auto;
+  .navbar__logo {
+    @apply h-24 w-auto;
   }
   .nav {
     @apply hidden items-center gap-8 lg:flex;
   }
   .nav-link {
-    @apply text-base font-semibold text-slate transition-colors hover:text-navy
-      dark:text-white/70 dark:hover:text-white;
+    @apply relative text-base font-semibold text-slate outline-none transition-colors
+      hover:text-navy focus-visible:text-navy
+      dark:text-white/70 dark:hover:text-white dark:focus-visible:text-white;
   }
   .nav-link.is-active {
     @apply text-navy dark:text-white;
+  }
+  .nav-link.is-active::after {
+    content: "";
+    @apply absolute inset-x-0 -bottom-1.5 mx-auto h-0.5 w-5 rounded-full bg-gold;
   }
   .navbar__mobile {
     @apply flex items-center gap-1 lg:hidden;
@@ -141,25 +143,56 @@
     @apply bg-gradient-to-br from-navy to-navy-deep text-white;
   }
   .hero__inner {
-    @apply grid items-center gap-10 py-24 lg:grid-cols-2;
+    @apply grid gap-12 py-20 lg:grid-cols-12 lg:items-start;
+  }
+  .hero__content {
+    @apply lg:col-span-7;
   }
   .hero__eyebrow {
-    @apply text-sm font-semibold uppercase tracking-wider text-gold;
+    @apply inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-gold;
+  }
+  .hero__eyebrow::before {
+    content: "";
+    @apply inline-block h-2 w-2 rounded-full bg-gold;
   }
   .hero__title {
-    @apply mt-4 text-4xl font-bold text-white md:text-5xl lg:text-6xl;
+    @apply mt-5 text-4xl font-bold leading-[1.15] text-white lg:text-[2.75rem];
+  }
+  .hero__title-accent {
+    @apply text-gold;
+  }
+  .hero__title-line2 {
+    @apply block;
   }
   .hero__text {
-    @apply mt-6 max-w-xl text-lg text-white/80;
+    @apply mt-6 max-w-xl text-lg text-white/75;
   }
   .hero__actions {
-    @apply mt-8 flex flex-wrap gap-4;
+    @apply mt-8 flex flex-wrap items-center gap-6;
   }
-  .hero__logo-wrap {
-    @apply hidden justify-center lg:flex;
+  .hero__link {
+    @apply inline-flex items-center gap-2 font-semibold text-white transition-colors hover:text-gold;
   }
-  .hero__logo-card {
-    @apply rounded-2xl bg-white p-8 shadow-soft;
+
+  /* Hero media + frosted stat badge */
+  .hero__media {
+    @apply relative mt-8 lg:col-span-5 lg:mt-0;
+  }
+  .hero__image {
+    @apply w-full rounded-2xl object-cover shadow-soft;
+    aspect-ratio: 3 / 2;
+  }
+
+  /* Audience strip below the hero */
+  .audience-strip {
+    @apply border-t border-white/10 bg-navy-deep py-5;
+  }
+  .audience-strip__inner {
+    @apply flex flex-wrap items-center justify-center gap-3;
+  }
+  .audience-pill {
+    @apply inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-sm font-medium text-white/80
+      transition hover:-translate-y-0.5 hover:border-gold/60 hover:text-white;
   }
 
   /* ---- Feature / value cards ------------------------------------------- */

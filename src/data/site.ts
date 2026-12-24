@@ -14,7 +14,7 @@ export const company = {
   tagline: "Driving Sustainable Finance. Creating Lasting Impact.",
   tin: "156282612",
   country: "Rwanda",
-  email: "ifiga.advisors@gmail.com",
+  email: "info@ifigaadvisors.com",
   phone: "+25078681816",
   address: "Kimironko - Gasabo - Kigali - Rwanda",
 }

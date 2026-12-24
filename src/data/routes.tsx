@@ -6,6 +6,8 @@ import Services from "../pages/Services"
 import Blog from "../pages/Blog"
 import Contact from "../pages/Contact"
 import FAQ from "../pages/FAQ"
+import PageNotFound from "../pages/PageNotFound"
+
 
 // ---------------------------------------------------------------------------
 // SINGLE SOURCE OF TRUTH for navigation + routing.
@@ -46,6 +48,8 @@ export const routes: AppRoute[] = [
   { path: "/blog", label: "Blog", element: <Blog />, nav: "main" },
   { path: "/faq", label: "FAQ", element: <FAQ />, nav: "main" },
   { path: "/contact", label: "Contact Us", element: <Contact />, nav: "cta" },
+  { path: "*", label: "Not found", element: <PageNotFound />, nav: "cta" },
+
 ]
 
 /** Routes shown as main navbar links / footer quick links. */

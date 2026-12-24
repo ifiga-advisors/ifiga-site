@@ -65,7 +65,7 @@ export default function Footer() {
           <div>
             <p className="footer-info__title">{company.fullName}</p>
             <p className="footer-info__text">
-              Registered in {company.country} · Company Code/TIN: {company.tin}
+              Registered in {company.country}
             </p>
             <p className="footer-info__hours">
               We respond to all inquiries within 24 hours.
